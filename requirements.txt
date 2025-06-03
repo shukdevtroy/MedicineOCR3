@@ -1,1 +1,3 @@
 openai
+pycryptodome 
+python-dotenv
