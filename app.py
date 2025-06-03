@@ -75,7 +75,7 @@ def extract_medicine_names(api_key, image_path, model_choice):
         return f"Error: {str(e)}"
 
 # Define the Gradio interface
-with gr.Blocks(title="Medicine Name Extractor", theme=gr.themes.Soft()) as app:
+with gr.Blocks(title="Medicine Name Extractor", theme=gr.themes.Ocean()) as app:
     gr.Markdown("# Medicine Name Extractor")
     gr.Markdown("Upload a prescription image and the app will extract medication names using AI vision models.")
     
